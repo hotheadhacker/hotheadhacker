@@ -61,7 +61,7 @@ npm i -g @cosmicstack/mercury-agent
 </td></tr></table>
 
 <!-- stats starts -->
-⭐ **22.8k** stars across **61** public repos · 👥 **717** followers · 🕒 updated 2026-12-18 11:23 UTC
+⭐ **22.8k** stars across **61** public repos · 👥 **718** followers · 🕒 updated 2026-12-18 17:42 UTC
 <!-- stats ends -->
 
 ---
