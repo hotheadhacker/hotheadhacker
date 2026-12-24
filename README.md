@@ -41,9 +41,9 @@ npm i -g @cosmicstack/mercury-agent
 
 #### 🚀 Latest releases
 <!-- releases starts -->
+[mercury-agent v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — 2026-12-24<br/>
 [mercury-agent captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22<br/>
-[mercury-agent v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — 2026-11-22<br/>
-[mercury-agent v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — 2026-11-17
+[mercury-agent v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — 2026-11-22
 <!-- releases ends -->
 
 </td><td valign="top" width="50%">
@@ -61,7 +61,7 @@ npm i -g @cosmicstack/mercury-agent
 </td></tr></table>
 
 <!-- stats starts -->
-⭐ **22.8k** stars across **61** public repos · 👥 **718** followers · 🕒 updated 2026-12-24 07:24 UTC
+⭐ **22.8k** stars across **61** public repos · 👥 **718** followers · 🕒 updated 2026-12-24 15:41 UTC
 <!-- stats ends -->
 
 ---
