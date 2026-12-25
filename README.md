@@ -26,7 +26,7 @@ npm i -g @cosmicstack/mercury-agent
 ### ⭐ Start here
 
 <!-- featured starts -->
-- 🪐 **[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent)** · ⭐ 4.3k — Soul-driven AI agent that runs 24/7 from CLI, Telegram & more
+- 🪐 **[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent)** · ⭐ 4.4k — Soul-driven AI agent that runs 24/7 from CLI, Telegram & more
 - 🙅 **[no-as-a-service](https://github.com/hotheadhacker/no-as-a-service)** · ⭐ 8k — An API that returns a random, realistic "no"
 - 🎬 **[seedbox-lite](https://github.com/hotheadhacker/seedbox-lite)** · ⭐ 4.5k — Lightweight torrent media center
 - 🐳 **[awesome-selfhost-docker](https://github.com/hotheadhacker/awesome-selfhost-docker)** · ⭐ 4.2k — Curated self-hosted apps you can run with Docker
@@ -50,7 +50,7 @@ npm i -g @cosmicstack/mercury-agent
 
 #### 🔨 Recently shipped to
 <!-- active starts -->
-[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) — 2026-12-24<br/>
+[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) — 2026-12-25<br/>
 [awesome-selfhost-docker](https://github.com/hotheadhacker/awesome-selfhost-docker) — 2026-10-12<br/>
 [mercury-agent-skills](https://github.com/cosmicstack-labs/mercury-agent-skills) — 2026-08-25<br/>
 [lazy-frames](https://github.com/cosmicstack-labs/lazy-frames) — 2026-08-19<br/>
@@ -61,7 +61,7 @@ npm i -g @cosmicstack/mercury-agent
 </td></tr></table>
 
 <!-- stats starts -->
-⭐ **22.8k** stars across **61** public repos · 👥 **718** followers · 🕒 updated 2026-12-25 01:24 UTC
+⭐ **22.8k** stars across **61** public repos · 👥 **718** followers · 🕒 updated 2026-12-25 08:58 UTC
 <!-- stats ends -->
 
 ---
